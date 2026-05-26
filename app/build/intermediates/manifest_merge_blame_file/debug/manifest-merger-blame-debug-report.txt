@@ -1,0 +1,60 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.ben10.widget"
+4    android:versionCode="1"
+5    android:versionName="1.0" >
+6
+7    <uses-sdk
+8        android:minSdkVersion="26"
+9        android:targetSdkVersion="34" />
+10
+11    <permission
+11-->[androidx.core:core:1.12.0] C:\Users\gladw\.gradle\caches\transforms-3\a02af45ee381eb3587200483e4a20c77\transformed\core-1.12.0\AndroidManifest.xml:22:5-24:47
+12        android:name="com.ben10.widget.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+12-->[androidx.core:core:1.12.0] C:\Users\gladw\.gradle\caches\transforms-3\a02af45ee381eb3587200483e4a20c77\transformed\core-1.12.0\AndroidManifest.xml:23:9-81
+13        android:protectionLevel="signature" />
+13-->[androidx.core:core:1.12.0] C:\Users\gladw\.gradle\caches\transforms-3\a02af45ee381eb3587200483e4a20c77\transformed\core-1.12.0\AndroidManifest.xml:24:9-44
+14
+15    <uses-permission android:name="com.ben10.widget.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
+15-->[androidx.core:core:1.12.0] C:\Users\gladw\.gradle\caches\transforms-3\a02af45ee381eb3587200483e4a20c77\transformed\core-1.12.0\AndroidManifest.xml:26:5-97
+15-->[androidx.core:core:1.12.0] C:\Users\gladw\.gradle\caches\transforms-3\a02af45ee381eb3587200483e4a20c77\transformed\core-1.12.0\AndroidManifest.xml:26:22-94
+16
+17    <application
+17-->C:\Vs code\ben10widget\app\src\main\AndroidManifest.xml:4:5-21:19
+18        android:allowBackup="true"
+18-->C:\Vs code\ben10widget\app\src\main\AndroidManifest.xml:5:9-35
+19        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+19-->[androidx.core:core:1.12.0] C:\Users\gladw\.gradle\caches\transforms-3\a02af45ee381eb3587200483e4a20c77\transformed\core-1.12.0\AndroidManifest.xml:28:18-86
+20        android:debuggable="true"
+21        android:extractNativeLibs="false"
+22        android:label="Ben 10 Widget"
+22-->C:\Vs code\ben10widget\app\src\main\AndroidManifest.xml:6:9-38
+23        android:supportsRtl="true"
+23-->C:\Vs code\ben10widget\app\src\main\AndroidManifest.xml:7:9-35
+24        android:testOnly="true" >
+25        <receiver
+25-->C:\Vs code\ben10widget\app\src\main\AndroidManifest.xml:9:9-19:20
+26            android:name="com.ben10.widget.Ben10Widget"
+26-->C:\Vs code\ben10widget\app\src\main\AndroidManifest.xml:10:13-40
+27            android:exported="true" >
+27-->C:\Vs code\ben10widget\app\src\main\AndroidManifest.xml:11:13-36
+28            <intent-filter>
+28-->C:\Vs code\ben10widget\app\src\main\AndroidManifest.xml:12:13-15:29
+29                <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
+29-->C:\Vs code\ben10widget\app\src\main\AndroidManifest.xml:13:17-84
+29-->C:\Vs code\ben10widget\app\src\main\AndroidManifest.xml:13:25-81
+30                <action android:name="com.ben10.widget.ACTION_TOGGLE" />
+30-->C:\Vs code\ben10widget\app\src\main\AndroidManifest.xml:14:17-73
+30-->C:\Vs code\ben10widget\app\src\main\AndroidManifest.xml:14:25-70
+31            </intent-filter>
+32
+33            <meta-data
+33-->C:\Vs code\ben10widget\app\src\main\AndroidManifest.xml:16:13-18:55
+34                android:name="android.appwidget.provider"
+34-->C:\Vs code\ben10widget\app\src\main\AndroidManifest.xml:17:17-58
+35                android:resource="@xml/widget_info" />
+35-->C:\Vs code\ben10widget\app\src\main\AndroidManifest.xml:18:17-52
+36        </receiver>
+37    </application>
+38
+39</manifest>

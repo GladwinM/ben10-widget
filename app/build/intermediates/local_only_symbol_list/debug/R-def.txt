@@ -1,0 +1,8 @@
+R_DEF: Internal format may change without notice
+local
+drawable omnitrix_aod
+drawable omnitrix_bg
+id widget_image
+id widget_time
+layout widget_ben10
+xml widget_info

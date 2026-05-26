@@ -1,0 +1,26 @@
+[
+    {
+        "merged": "C:\\Users\\gladw\\.gradle\\daemon\\8.0\\com.ben10.widget.app-merged_res-8:\\layout_widget_ben10.xml.flat",
+        "source": "C:\\Users\\gladw\\.gradle\\daemon\\8.0\\com.ben10.widget.app-main-10:\\layout\\widget_ben10.xml"
+    },
+    {
+        "merged": "com.ben10.widget.app-merged_res-8:/xml_widget_info.xml.flat",
+        "source": "com.ben10.widget.app-main-10:/xml/widget_info.xml"
+    },
+    {
+        "merged": "C:\\Users\\gladw\\.gradle\\daemon\\8.0\\com.ben10.widget.app-merged_res-8:\\drawable_omnitrix_aod.png.flat",
+        "source": "C:\\Users\\gladw\\.gradle\\daemon\\8.0\\com.ben10.widget.app-main-10:\\drawable\\omnitrix_aod.png"
+    },
+    {
+        "merged": "C:\\Users\\gladw\\.gradle\\daemon\\8.0\\com.ben10.widget.app-merged_res-8:\\drawable_omnitrix_bg.png.flat",
+        "source": "C:\\Users\\gladw\\.gradle\\daemon\\8.0\\com.ben10.widget.app-main-10:\\drawable\\omnitrix_bg.png"
+    },
+    {
+        "merged": "C:\\Users\\gladw\\.gradle\\daemon\\8.0\\com.ben10.widget.app-merged_res-8:\\xml_widget_info.xml.flat",
+        "source": "C:\\Users\\gladw\\.gradle\\daemon\\8.0\\com.ben10.widget.app-main-10:\\xml\\widget_info.xml"
+    },
+    {
+        "merged": "com.ben10.widget.app-merged_res-8:/layout_widget_ben10.xml.flat",
+        "source": "com.ben10.widget.app-main-10:/layout/widget_ben10.xml"
+    }
+]
